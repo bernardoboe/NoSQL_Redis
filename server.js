@@ -4,7 +4,7 @@ const redis = require('redis');
 const path = require('path');
 
 const app = express();
-let cli = null;
+let client = null;
 
 app.use(bodyParser.json());
 app.use(express.static(path.join(__dirname, 'public')));
@@ -30,3 +30,4 @@ app.get('/pedidos', async (req, res) => {
 });
 
 app.listen(3000, () => console.log('Servidor rodando...'));
+
